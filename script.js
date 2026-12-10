@@ -737,4 +737,37 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+    // 14. Інтерактивна міні-вікторина на сторінці «Про проєкт»
+    const quizItems = document.querySelectorAll('.quiz-item');
+    const quizScoreBadge = document.getElementById('quizScoreBadge');
+    if (quizItems.length > 0) {
+        let score = 0;
+        let answered = 0;
+
+        quizItems.forEach(item => {
+            const correctIdx = item.dataset.correct;
+            const buttons = item.querySelectorAll('.quiz-opt');
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    if (item.dataset.done === 'true') return;
+                    item.dataset.done = 'true';
+                    answered++;
+
+                    if (btn.dataset.idx === correctIdx) {
+                        btn.classList.add('correct');
+                        score++;
+                    } else {
+                        btn.classList.add('wrong');
+                        buttons[Number(correctIdx)]?.classList.add('correct');
+                    }
+
+                    buttons.forEach(b => { b.disabled = true; });
+                    if (quizScoreBadge) {
+                        quizScoreBadge.textContent = `Результат: ${score} з ${quizItems.length}`;
+                    }
+                });
+            });
+        });
+    }
 });
