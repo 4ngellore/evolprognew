@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>evolprog — Використані джерела</title>
+    <title>evolprog — Про проєкт та джерела</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,22 +17,90 @@
                 <a href="epochs.html">Епохи розвитку</a>
                 <a href="tree.html">Дерево мов</a>
                 <a href="future.html">AI та майбутнє</a>
-                <a href="sources.html" class="active">Джерела</a>
+                <a href="sources.html" class="active">Про проєкт</a>
             </nav>
         </div>
     </header>
 
-<main class="container" style="padding: 56px 32px 110px;">
-        <div class="sources-hero">
-            <p class="sources-kicker">// БІБЛІОГРАФІЯ ТА ВЕБРЕСУРСИ</p>
-            <h1 class="section-lead-title">Використані <span class="text-gradient">джерела</span></h1>
+    <main class="container" style="padding: 56px 32px 110px;">
+        <!-- ВСТУП ПРО ПРОЄКТ -->
+        <div class="sources-hero reveal">
+            <p class="sources-kicker">// ПРО ВЕБПРОЄКТ • СТРУКТУРА • БІБЛІОГРАФІЯ</p>
+            <h1 class="section-lead-title">Про проєкт <span class="text-gradient">evolprog</span> та джерела</h1>
             <p class="sources-subtitle">
-                Аналітичні статті, освітні матеріали, офіційна документація та індекси популярності, використані під час створення вебпроєкту <strong>evolprog</strong>.
+                Інтерактивний освітній вебпортал, створений для наочного вивчення еволюції мов програмування — від двійкових кодів і перфокарт 1940-х років до сучасної генерації коду за допомогою штучного інтелекту.
             </p>
         </div>
 
-        <!-- 4 основні статті (симетрична сітка 2x2) -->
-        <section class="sources-primary-grid">
+        <!-- КАРТКА ПРО ІДЕЮ ТА СТРУКТУРУ ПРОЄКТУ (БЕЗ БЛОКУ ПРО ДИЗАЙН) -->
+        <section class="reveal" style="margin-bottom: 36px;">
+            <article class="card about-card">
+                <div class="card-body">
+                    <div class="source-meta">
+                        <span class="source-num">01 / МЕТА ТА МОЖЛИВОСТІ</span>
+                        <span class="source-domain">Освітній вебпроєкт</span>
+                    </div>
+                    <h3>Для чого створено evolprog?</h3>
+                    <p>
+                        Історія програмування часто сприймається як сухий набір дат і термінів. Головна ідея <strong>evolprog</strong> — зробити навчання інтерактивним, щоб кожну епоху та парадигму можна було не лише прочитати, а й одразу перевірити на практиці.
+                    </p>
+                    <ul class="project-highlights">
+                        <li><strong>5 структурованих розділів:</strong> оглядова карусель епох, детальна хронологія, генеалогічне дерево мов, тренди AI та бібліографія.</li>
+                        <li><strong>Інтерактивні тренажери на головній:</strong> 8-бітний перемикач символів, покроковий конвеєр алгоритму, пульт ООП та симулятор AI-промптів.</li>
+                        <li><strong>Інтерактивне дерево та пісочниця коду:</strong> фільтрація мов за парадигмами та запуск прикладів коду різних поколінь.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+
+        <!-- МІНІ-ВІКТОРИНА ДЛЯ САМОПЕРЕВІРКИ -->
+        <section class="quiz-box reveal">
+            <div class="quiz-header">
+                <div>
+                    <span class="sources-kicker">// ІНТЕРАКТИВНА ПЕРЕВІРКА ЗНАНЬ</span>
+                    <h2 style="color: var(--emerald-deep); font-size: 1.55rem; margin-top: 4px;">Експрес-тест: Еволюція мов програмування</h2>
+                </div>
+                <span class="source-domain" id="quizScoreBadge">Питань: 3</span>
+            </div>
+
+            <div class="quiz-questions" id="quizContainer">
+                <div class="quiz-item" data-correct="1">
+                    <p class="quiz-q">1. Яка мова 1957 року стала першою успішною високорівневою мовою для наукових обчислень?</p>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-opt" data-idx="0">Python</button>
+                        <button type="button" class="quiz-opt" data-idx="1">FORTRAN</button>
+                        <button type="button" class="quiz-opt" data-idx="2">JavaScript</button>
+                    </div>
+                </div>
+
+                <div class="quiz-item" data-correct="2">
+                    <p class="quiz-q">2. Який принцип ООП дозволяє одній команді <code>start()</code> працювати по-різному для різних об’єктів?</p>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-opt" data-idx="0">Компіляція</button>
+                        <button type="button" class="quiz-opt" data-idx="1">Рекурсія</button>
+                        <button type="button" class="quiz-opt" data-idx="2">Поліморфізм</button>
+                    </div>
+                </div>
+
+                <div class="quiz-item" data-correct="0">
+                    <p class="quiz-q">3. Яка мова була створена Деннісом Рітчі у 1972 році та стала основою для ОС UNIX?</p>
+                    <div class="quiz-options">
+                        <button type="button" class="quiz-opt" data-idx="0">Мова C</button>
+                        <button type="button" class="quiz-opt" data-idx="1">COBOL</button>
+                        <button type="button" class="quiz-opt" data-idx="2">Haskell</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ЗАГОЛОВОК БЛОКУ ДЖЕРЕЛ -->
+        <div class="sources-section-divider reveal">
+            <span class="sources-kicker">// БІБЛІОГРАФІЯ ТА ВЕБРЕСУРСИ</span>
+            <h2 style="color: var(--emerald-deep); font-size: 1.75rem; margin-top: 6px;">Використані джерела</h2>
+        </div>
+
+        <!-- 4 основні статті (симетрична сітка 2x2 з робочими посиланнями) -->
+        <section class="sources-primary-grid reveal">
             <article class="card source-card">
                 <div class="card-body">
                     <div class="source-meta">
@@ -99,7 +167,7 @@
         </section>
 
         <!-- 2 нижні блоки (симетрична сітка 1x2) -->
-        <section class="sources-secondary-grid">
+        <section class="sources-secondary-grid reveal">
             <article class="card source-card">
                 <div class="card-body">
                     <div class="source-meta">
@@ -164,7 +232,7 @@
                 <a href="epochs.html">Епохи розвитку</a>
                 <a href="tree.html">Дерево мов</a>
                 <a href="future.html">AI та майбутнє</a>
-                <a href="sources.html">Джерела</a>
+                <a href="sources.html">Про проєкт</a>
             </div>
         </div>
 
